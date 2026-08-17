@@ -1,0 +1,74 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 64,
+    "height": 64
+  },
+  "durationMs": 220,
+  "fps": 24,
+  "loop": false,
+  "forces": {
+    "drag": 1.4,
+    "turbulence": {
+      "amplitude": 0.2,
+      "scale": 0.1
+    }
+  },
+  "emitters": [
+    {
+      "name": "beam",
+      "shape": "edge",
+      "position": [
+        16,
+        32,
+        0
+      ],
+      "extent": {
+        "radius": 0,
+        "size": [
+          32,
+          0,
+          0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 42,
+        "atMs": 0
+      },
+      "lifetimeMs": 150,
+      "lifetimeSpread": 60,
+      "speed": 4,
+      "speedSpread": 1,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "coneAngle": 18,
+      "particle": {
+        "sizeCurve": {
+          "interp": "linear",
+          "from": 2.4,
+          "to": 0.4
+        },
+        "opacityCurve": {
+          "interp": "linear",
+          "from": 1,
+          "to": 0.05
+        },
+        "colorGradient": [
+          {
+            "color": "#ffffff",
+            "at": 0
+          },
+          {
+            "color": "#7dbfff",
+            "at": 1
+          }
+        ],
+        "stretch": 3.8
+      }
+    }
+  ]
+}
